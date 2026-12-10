@@ -9,6 +9,18 @@
 
 ---
 
+## Demo
+
+![Các màn hình của botbuddy](assets/botbuddy-ui-screens.png)
+
+*Từ trái sang: đăng nhập bằng username, chọn quán, màn hình chat với câu hỏi gợi ý, và menu của quán.*
+
+![Chat với agent](assets/botbuddy-ui-chat.png)
+
+*Một lượt chat: agent gợi ý món ngọt, thêm món vào giỏ và tính tổng tiền (đã gồm phí phục vụ và VAT).*
+
+---
+
 ## Chạy nhanh
 
 Yêu cầu: Python 3.11+ và [`uv`](https://docs.astral.sh/uv/).
