@@ -1,0 +1,475 @@
+[
+  {
+    "id": "bbq-01",
+    "name": "Thăn bò Wagyu A5",
+    "category": "Thịt bò nướng",
+    "price": 690000,
+    "description": "Thịt mềm như bơ, vân mỡ cẩm thạch, chỉ cần nướng tái với muối hồng là đủ ngon.",
+    "ingredients": [
+      "Thăn bò Wagyu Nhật",
+      "Muối hồng",
+      "Tiêu đen"
+    ],
+    "tags": [
+      "Không cay",
+      "Cao cấp",
+      "Giàu đạm"
+    ],
+    "available_time": "Tối",
+    "best_paired_with": [
+      "bbq-20",
+      "bbq-12"
+    ],
+    "is_available": false
+  },
+  {
+    "id": "bbq-02",
+    "name": "Ba chỉ bò Mỹ nướng",
+    "category": "Thịt bò nướng",
+    "price": 189000,
+    "description": "Ba chỉ bò thái mỏng, nướng nhanh trên than hoa, chấm sốt mè rang béo nhẹ.",
+    "ingredients": [
+      "Ba chỉ bò Mỹ",
+      "Sốt mè rang",
+      "Tỏi"
+    ],
+    "tags": [
+      "Không cay",
+      "Bán chạy"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-17",
+      "bbq-12",
+      "bbq-20"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-03",
+    "name": "Ba chỉ heo nướng",
+    "category": "Thịt heo nướng",
+    "price": 159000,
+    "description": "Ba chỉ heo dày, nướng giòn bì, cuốn cùng xà lách, tỏi và kimchi.",
+    "ingredients": [
+      "Ba chỉ heo",
+      "Xà lách",
+      "Tỏi",
+      "Tương ssamjang"
+    ],
+    "tags": [
+      "Không cay",
+      "Bán chạy"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-17",
+      "bbq-18"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-04",
+    "name": "Sườn bẹ heo sốt BBQ",
+    "category": "Thịt heo nướng",
+    "price": 280000,
+    "description": "Sườn nhiều thịt, chín mềm róc xương, phủ sốt BBQ bóng bẩy. Vị ngọt mặn hài hoà, trẻ em rất thích.",
+    "ingredients": [
+      "Sườn heo bẹ",
+      "Sốt BBQ đặc chế",
+      "Mật ong"
+    ],
+    "tags": [
+      "Không cay",
+      "Ngọt",
+      "Trẻ em yêu thích"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-15",
+      "bbq-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-05",
+    "name": "Gà nướng sốt cay Hàn Quốc",
+    "category": "Gà nướng",
+    "price": 169000,
+    "description": "Đùi gà rút xương ướp sốt gochujang, nướng xém cạnh, cay ngọt đậm đà.",
+    "ingredients": [
+      "Đùi gà",
+      "Sốt gochujang",
+      "Mè rang"
+    ],
+    "tags": [
+      "Cay",
+      "Ngọt"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-18",
+      "bbq-19"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-06",
+    "name": "Mực lá nướng sa tế",
+    "category": "Hải sản nướng",
+    "price": 210000,
+    "description": "Mực tươi dày mình, nướng dai giòn, vị ngọt của biển hoà quyện cùng sa tế cay tê.",
+    "ingredients": [
+      "Mực lá tươi",
+      "Sa tế tôm",
+      "Sả"
+    ],
+    "tags": [
+      "Cay",
+      "Hải sản"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-18",
+      "bbq-14"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-07",
+    "name": "Tôm sú nướng muối ớt",
+    "category": "Hải sản nướng",
+    "price": 240000,
+    "description": "Tôm chắc thịt, vỏ giòn thấm muối ớt cay nồng. Rất hợp làm món nhắm cùng bia.",
+    "ingredients": [
+      "Tôm sú",
+      "Muối hột",
+      "Ớt tươi"
+    ],
+    "tags": [
+      "Cay",
+      "Hải sản",
+      "Món nhắm"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-18",
+      "bbq-19"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-08",
+    "name": "Nấm tổng hợp nướng giấy bạc",
+    "category": "Món ăn kèm",
+    "price": 85000,
+    "description": "Nấm kim châm và nấm đùi gà nướng trong giấy bạc, giữ trọn nước ngọt, thơm bơ tỏi.",
+    "ingredients": [
+      "Nấm kim châm",
+      "Nấm đùi gà",
+      "Bơ",
+      "Tỏi"
+    ],
+    "tags": [
+      "Chay",
+      "Ngọt thanh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-02",
+      "bbq-03"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-09",
+    "name": "Canh kimchi đậu hũ non",
+    "category": "Món ăn kèm",
+    "price": 110000,
+    "description": "Nước dùng chua cay nóng hổi, đậu hũ mềm mượt. Rất hợp để húp sau khi ăn thịt nướng.",
+    "ingredients": [
+      "Kimchi",
+      "Đậu hũ non",
+      "Ba chỉ heo"
+    ],
+    "tags": [
+      "Cay",
+      "Nóng"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "bbq-03",
+      "bbq-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-10",
+    "name": "Tokbokki phô mai",
+    "category": "Món ăn kèm",
+    "price": 89000,
+    "description": "Bánh gạo dẻo sốt cay ngọt, phủ phô mai mozzarella kéo sợi.",
+    "ingredients": [
+      "Bánh gạo",
+      "Sốt gochujang",
+      "Phô mai mozzarella",
+      "Chả cá"
+    ],
+    "tags": [
+      "Cay nhẹ",
+      "Ngọt",
+      "Trẻ em yêu thích"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-15",
+      "bbq-16"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-11",
+    "name": "Salad hoa quả sốt sữa chua",
+    "category": "Khai vị",
+    "price": 95000,
+    "description": "Vị chua ngọt thanh mát, giúp giải ngấy khi ăn nhiều đồ nướng béo.",
+    "ingredients": [
+      "Táo",
+      "Lê",
+      "Dưa hấu",
+      "Sữa chua không đường"
+    ],
+    "tags": [
+      "Chay",
+      "Thanh mát",
+      "Ngọt"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-04",
+      "bbq-02"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-12",
+    "name": "Cơm trộn Bibimbap",
+    "category": "Món chính",
+    "price": 99000,
+    "description": "Cơm trộn rau củ, bò xào, trứng lòng đào và tương ớt Hàn, trộn đều ăn trong thố đá nóng.",
+    "ingredients": [
+      "Cơm",
+      "Bò xào",
+      "Trứng",
+      "Rau củ",
+      "Tương ớt Hàn"
+    ],
+    "tags": [
+      "Cay nhẹ",
+      "No bụng"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "bbq-09",
+      "bbq-16"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-13",
+    "name": "Mì lạnh Naengmyeon",
+    "category": "Món chính",
+    "price": 135000,
+    "description": "Sợi mì dai giòn trong nước dùng bò lạnh có đá viên, làm dịu cái nóng của bếp nướng.",
+    "ingredients": [
+      "Mì kiều mạch",
+      "Nước dùng bò",
+      "Lê",
+      "Trứng luộc"
+    ],
+    "tags": [
+      "Lạnh",
+      "Sảng khoái"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "bbq-02",
+      "bbq-03"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-14",
+    "name": "Lẩu Thái hải sản",
+    "category": "Lẩu",
+    "price": 450000,
+    "description": "Vị chua cay mặn ngọt bùng nổ, đầy ắp hải sản tươi. Hợp nhóm 2-3 người ăn kết thúc bữa.",
+    "ingredients": [
+      "Tôm",
+      "Mực",
+      "Nghêu",
+      "Sả",
+      "Lá chanh",
+      "Ớt"
+    ],
+    "tags": [
+      "Cay",
+      "Nhóm đông",
+      "Hải sản"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "bbq-18",
+      "bbq-06"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-15",
+    "name": "Nước ép táo nguyên chất",
+    "category": "Đồ uống",
+    "price": 55000,
+    "description": "Vị ngọt tự nhiên của táo, không thêm đường. Phù hợp cho trẻ nhỏ.",
+    "ingredients": [
+      "Táo tươi"
+    ],
+    "tags": [
+      "Lạnh",
+      "Không cồn",
+      "Tốt cho sức khoẻ"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-04"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-16",
+    "name": "Trà đào cam sả",
+    "category": "Đồ uống",
+    "price": 49000,
+    "description": "Trà đen ủ lạnh với đào miếng, cam vàng và sả, chua ngọt thơm mát.",
+    "ingredients": [
+      "Trà đen",
+      "Đào ngâm",
+      "Cam",
+      "Sả"
+    ],
+    "tags": [
+      "Lạnh",
+      "Không cồn",
+      "Ngọt"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-10",
+      "bbq-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-17",
+    "name": "Kimchi cải thảo",
+    "category": "Món ăn kèm",
+    "price": 35000,
+    "description": "Kimchi lên men tại quán, chua cay giòn, ăn kèm thịt nướng để cân vị.",
+    "ingredients": [
+      "Cải thảo",
+      "Ớt bột Hàn",
+      "Tỏi",
+      "Gừng"
+    ],
+    "tags": [
+      "Cay",
+      "Chay"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-02",
+      "bbq-03"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-18",
+    "name": "Bia Sapporo tươi",
+    "category": "Đồ uống",
+    "price": 55000,
+    "description": "Bia êm, bọt mịn, cực kỳ sảng khoái khi uống kèm thịt nướng đậm đà.",
+    "ingredients": [
+      "Mạch nha",
+      "Hoa bia"
+    ],
+    "tags": [
+      "Lạnh",
+      "Có cồn"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-06",
+      "bbq-07",
+      "bbq-03"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-19",
+    "name": "Soju vị đào",
+    "category": "Đồ uống",
+    "price": 95000,
+    "description": "Soju Hàn Quốc vị đào, ngọt nhẹ, dễ uống, nồng độ 12%.",
+    "ingredients": [
+      "Soju",
+      "Hương đào"
+    ],
+    "tags": [
+      "Có cồn",
+      "Ngọt"
+    ],
+    "available_time": "Tối",
+    "best_paired_with": [
+      "bbq-05",
+      "bbq-07"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "bbq-20",
+    "name": "Nước suối khoáng",
+    "category": "Đồ uống",
+    "price": 20000,
+    "description": "Nước khoáng đóng chai lạnh, làm sạch vị giác giữa các món.",
+    "ingredients": [
+      "Nước khoáng thiên nhiên"
+    ],
+    "tags": [
+      "Lạnh",
+      "Cơ bản"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  },
+  {
+    "id": "bbq-21",
+    "name": "Kem trà xanh matcha",
+    "category": "Tráng miệng",
+    "price": 45000,
+    "description": "Kem matcha Nhật mịn, đắng nhẹ ngọt dịu, kết thúc bữa nướng rất hợp.",
+    "ingredients": [
+      "Bột matcha",
+      "Sữa tươi",
+      "Kem whipping"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "bbq-16"
+    ],
+    "is_available": true
+  }
+]

@@ -41,3 +41,7 @@ uv.lock
 external_data_storage/
 check_list.md
 .agents/*
+# botbuddy
+data/.qdrant/
+*.tmp
+_backup_old/

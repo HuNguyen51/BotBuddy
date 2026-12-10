@@ -1,13 +1,13 @@
 FROM python:3.13-slim
 
-RUN pip install uv --no-cache-dir
-
-COPY . /app
+COPY --from=ghcr.io/astral-sh/uv:latest /uv /usr/local/bin/uv
 
 WORKDIR /app
+COPY pyproject.toml uv.lock ./
+RUN uv sync --frozen --no-dev
 
-RUN uv pip install . --system --no-cache-dir
+COPY . .
 
-RUN mkdir -p logs data/chroma_db data/documents
-
-CMD ["uv", "run", "python", "main.py"]
+ENV HOST=0.0.0.0 PORT=8000
+EXPOSE 8000
+CMD ["uv", "run", "--no-dev", "python", "main.py"]

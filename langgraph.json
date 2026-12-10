@@ -1,0 +1,7 @@
+{
+  "dependencies": ["."],
+  "graphs": {
+    "botbuddy": "./botbuddy/agent/graph.py:make_graph"
+  },
+  "env": ".env"
+}

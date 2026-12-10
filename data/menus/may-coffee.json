@@ -1,0 +1,324 @@
+[
+  {
+    "id": "may-01",
+    "name": "Cà phê đen đá",
+    "category": "Cà phê",
+    "price": 29000,
+    "description": "Robusta Lâm Đồng pha phin, đậm đắng, hậu vị sô-cô-la.",
+    "ingredients": [
+      "Cà phê Robusta"
+    ],
+    "tags": [
+      "Đắng",
+      "Đậm",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-11",
+      "may-13"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-02",
+    "name": "Cà phê sữa đá",
+    "category": "Cà phê",
+    "price": 32000,
+    "description": "Cà phê phin với sữa đặc, ngọt béo cân bằng, kiểu Sài Gòn.",
+    "ingredients": [
+      "Cà phê Robusta",
+      "Sữa đặc"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh",
+      "Bán chạy"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-13",
+      "may-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-03",
+    "name": "Bạc xỉu",
+    "category": "Cà phê",
+    "price": 35000,
+    "description": "Nhiều sữa ít cà phê, ngọt dịu dễ uống cho người mới uống cà phê.",
+    "ingredients": [
+      "Cà phê",
+      "Sữa đặc",
+      "Sữa tươi"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh",
+      "Nhẹ"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-12",
+      "may-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-04",
+    "name": "Cà phê muối",
+    "category": "Cà phê",
+    "price": 39000,
+    "description": "Cà phê phủ lớp kem muối béo mặn nhẹ, đặc sản kiểu Huế.",
+    "ingredients": [
+      "Cà phê",
+      "Kem tươi",
+      "Muối"
+    ],
+    "tags": [
+      "Mặn ngọt",
+      "Lạnh",
+      "Đặc sản"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-05",
+    "name": "Cold brew cam vàng",
+    "category": "Cà phê",
+    "price": 49000,
+    "description": "Cà phê Arabica ủ lạnh 18 tiếng, thêm cam vàng tươi, chua thanh ít đắng.",
+    "ingredients": [
+      "Cà phê Arabica",
+      "Cam vàng"
+    ],
+    "tags": [
+      "Ít đắng",
+      "Lạnh",
+      "Thanh mát"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-06",
+    "name": "Trà sen vàng",
+    "category": "Trà",
+    "price": 45000,
+    "description": "Trà ô long, hạt sen bùi, kem cheese mặn nhẹ phía trên.",
+    "ingredients": [
+      "Trà ô long",
+      "Hạt sen",
+      "Kem cheese"
+    ],
+    "tags": [
+      "Ngọt nhẹ",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-07",
+    "name": "Trà vải hoa hồng",
+    "category": "Trà",
+    "price": 45000,
+    "description": "Trà xanh nhài với vải thiều và siro hoa hồng, thơm ngọt.",
+    "ingredients": [
+      "Trà xanh nhài",
+      "Vải",
+      "Siro hoa hồng"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh",
+      "Không caffeine cao"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-14"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-08",
+    "name": "Matcha latte",
+    "category": "Trà",
+    "price": 49000,
+    "description": "Matcha Uji pha với sữa tươi, có thể chọn nóng hoặc đá.",
+    "ingredients": [
+      "Bột matcha",
+      "Sữa tươi"
+    ],
+    "tags": [
+      "Ít ngọt",
+      "Nóng/Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-12",
+      "may-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-09",
+    "name": "Cacao nóng",
+    "category": "Đồ uống khác",
+    "price": 42000,
+    "description": "Cacao Đắk Lắk nguyên chất với sữa tươi, ấm người những buổi Đà Lạt se lạnh.",
+    "ingredients": [
+      "Bột cacao",
+      "Sữa tươi"
+    ],
+    "tags": [
+      "Nóng",
+      "Ngọt",
+      "Không caffeine cao"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-11",
+      "may-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-10",
+    "name": "Sinh tố bơ",
+    "category": "Đồ uống khác",
+    "price": 49000,
+    "description": "Bơ sáp Đắk Lắk xay cùng sữa đặc, béo mịn, rất no.",
+    "ingredients": [
+      "Bơ sáp",
+      "Sữa đặc",
+      "Đá"
+    ],
+    "tags": [
+      "Béo",
+      "Ngọt",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  },
+  {
+    "id": "may-11",
+    "name": "Bánh croissant bơ",
+    "category": "Bánh",
+    "price": 35000,
+    "description": "Croissant bơ Pháp nướng mỗi sáng, vỏ giòn nhiều lớp.",
+    "ingredients": [
+      "Bột mì",
+      "Bơ lạt",
+      "Trứng"
+    ],
+    "tags": [
+      "Giòn",
+      "Béo"
+    ],
+    "available_time": "Sáng",
+    "best_paired_with": [
+      "may-01",
+      "may-02"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-12",
+    "name": "Bánh tiramisu",
+    "category": "Bánh",
+    "price": 49000,
+    "description": "Tiramisu mascarpone, cốt bánh thấm espresso và rượu rum nhẹ.",
+    "ingredients": [
+      "Mascarpone",
+      "Bánh ladyfinger",
+      "Espresso",
+      "Bột cacao"
+    ],
+    "tags": [
+      "Ngọt",
+      "Có chút cồn"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-01",
+      "may-08"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-13",
+    "name": "Bánh mì que pate",
+    "category": "Bánh",
+    "price": 25000,
+    "description": "Bánh mì que giòn nhân pate gan và bơ, cay nhẹ tương ớt.",
+    "ingredients": [
+      "Bánh mì",
+      "Pate gan",
+      "Bơ",
+      "Tương ớt"
+    ],
+    "tags": [
+      "Mặn",
+      "Cay nhẹ"
+    ],
+    "available_time": "Sáng",
+    "best_paired_with": [
+      "may-02",
+      "may-01"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-14",
+    "name": "Cheesecake chanh dây",
+    "category": "Bánh",
+    "price": 49000,
+    "description": "Cheesecake nướng mịn, sốt chanh dây chua ngọt.",
+    "ingredients": [
+      "Cream cheese",
+      "Chanh dây",
+      "Bánh quy"
+    ],
+    "tags": [
+      "Ngọt",
+      "Chua nhẹ"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "may-07",
+      "may-05"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "may-15",
+    "name": "Hạt hướng dương",
+    "category": "Ăn vặt",
+    "price": 15000,
+    "description": "Đĩa hạt hướng dương rang, nhâm nhi khi ngồi lâu.",
+    "ingredients": [
+      "Hạt hướng dương"
+    ],
+    "tags": [
+      "Mặn",
+      "Chay"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  }
+]

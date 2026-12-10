@@ -1,0 +1,348 @@
+[
+  {
+    "id": "pho-01",
+    "name": "Phở bò tái",
+    "category": "Phở",
+    "price": 65000,
+    "description": "Bánh phở mềm, thịt bò tái chần vừa tới, nước dùng ninh xương 12 tiếng trong và ngọt.",
+    "ingredients": [
+      "Bánh phở",
+      "Thịt bò tái",
+      "Hành lá",
+      "Gừng nướng"
+    ],
+    "tags": [
+      "Nóng",
+      "Bán chạy"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-07",
+      "pho-08"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-02",
+    "name": "Phở bò chín",
+    "category": "Phở",
+    "price": 60000,
+    "description": "Thịt bò chín nạm gầu thái mỏng, mềm thơm, hợp người không ăn được tái.",
+    "ingredients": [
+      "Bánh phở",
+      "Bò chín",
+      "Nạm",
+      "Gầu"
+    ],
+    "tags": [
+      "Nóng"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-07",
+      "pho-08"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-03",
+    "name": "Phở gà ta",
+    "category": "Phở",
+    "price": 60000,
+    "description": "Gà ta xé, da giòn, nước dùng thanh nhẹ thơm lá chanh.",
+    "ingredients": [
+      "Bánh phở",
+      "Gà ta",
+      "Lá chanh"
+    ],
+    "tags": [
+      "Nóng",
+      "Thanh nhẹ"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-08",
+      "pho-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-04",
+    "name": "Phở bò đặc biệt",
+    "category": "Phở",
+    "price": 85000,
+    "description": "Tô lớn đủ tái, chín, gân, bò viên, cho người ăn khoẻ.",
+    "ingredients": [
+      "Bánh phở",
+      "Bò tái",
+      "Bò chín",
+      "Gân",
+      "Bò viên"
+    ],
+    "tags": [
+      "Nóng",
+      "No bụng"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-07",
+      "pho-13"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-05",
+    "name": "Bún chả Hà Nội",
+    "category": "Bún",
+    "price": 70000,
+    "description": "Chả viên và chả miếng nướng than, nước chấm chua ngọt, ăn kèm bún và rau sống.",
+    "ingredients": [
+      "Bún",
+      "Thịt heo nướng",
+      "Đu đủ",
+      "Rau sống"
+    ],
+    "tags": [
+      "Không cay",
+      "Đặc sản"
+    ],
+    "available_time": "Trưa",
+    "best_paired_with": [
+      "pho-06",
+      "pho-13"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-06",
+    "name": "Nem rán (3 cái)",
+    "category": "Món ăn kèm",
+    "price": 45000,
+    "description": "Nem cuốn giấy gạo chiên vàng giòn, nhân thịt, miến, mộc nhĩ.",
+    "ingredients": [
+      "Thịt heo",
+      "Miến",
+      "Mộc nhĩ",
+      "Bánh đa nem"
+    ],
+    "tags": [
+      "Giòn",
+      "Chiên"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-05",
+      "pho-13"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-07",
+    "name": "Quẩy giòn",
+    "category": "Món ăn kèm",
+    "price": 10000,
+    "description": "Quẩy chiên giòn, chấm nước phở là chuẩn vị Hà Nội.",
+    "ingredients": [
+      "Bột mì"
+    ],
+    "tags": [
+      "Giòn",
+      "Chay"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-01",
+      "pho-02"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-08",
+    "name": "Trứng chần",
+    "category": "Món ăn kèm",
+    "price": 10000,
+    "description": "Trứng gà chần lòng đào, thả vào tô phở cho nước dùng béo hơn.",
+    "ingredients": [
+      "Trứng gà"
+    ],
+    "tags": [
+      "Béo"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-01",
+      "pho-03"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-09",
+    "name": "Bún bò Huế",
+    "category": "Bún",
+    "price": 70000,
+    "description": "Nước dùng đậm mùi sả và mắm ruốc, cay nồng kiểu Huế, có giò heo và chả cua.",
+    "ingredients": [
+      "Bún sợi to",
+      "Bắp bò",
+      "Giò heo",
+      "Chả cua",
+      "Sả",
+      "Ớt sa tế"
+    ],
+    "tags": [
+      "Cay",
+      "Nóng"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-12",
+      "pho-13"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-10",
+    "name": "Gỏi cuốn tôm thịt (2 cuốn)",
+    "category": "Khai vị",
+    "price": 45000,
+    "description": "Cuốn tôm, thịt luộc, bún và rau thơm, chấm tương đậu phộng.",
+    "ingredients": [
+      "Tôm",
+      "Thịt heo",
+      "Bún",
+      "Rau thơm",
+      "Bánh tráng"
+    ],
+    "tags": [
+      "Thanh mát",
+      "Không cay"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-12"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-11",
+    "name": "Cơm rang dưa bò",
+    "category": "Cơm",
+    "price": 75000,
+    "description": "Cơm rang tơi hạt, dưa cải chua giòn, bò xào mềm.",
+    "ingredients": [
+      "Cơm",
+      "Thịt bò",
+      "Dưa cải chua",
+      "Hành tây"
+    ],
+    "tags": [
+      "Không cay",
+      "No bụng"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "pho-12",
+      "pho-14"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-12",
+    "name": "Trà đá",
+    "category": "Đồ uống",
+    "price": 5000,
+    "description": "Trà xanh pha loãng uống với đá, thứ không thể thiếu khi ăn phở.",
+    "ingredients": [
+      "Trà xanh",
+      "Đá"
+    ],
+    "tags": [
+      "Lạnh",
+      "Không cồn"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  },
+  {
+    "id": "pho-13",
+    "name": "Nước sấu đá",
+    "category": "Đồ uống",
+    "price": 25000,
+    "description": "Sấu ngâm đường, chua ngọt giải nhiệt, đặc sản mùa hè Hà Nội.",
+    "ingredients": [
+      "Quả sấu",
+      "Đường",
+      "Gừng"
+    ],
+    "tags": [
+      "Lạnh",
+      "Ngọt",
+      "Không cồn"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [
+      "pho-05"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-14",
+    "name": "Bia Hà Nội",
+    "category": "Đồ uống",
+    "price": 25000,
+    "description": "Bia chai Hà Nội ướp lạnh.",
+    "ingredients": [
+      "Mạch nha",
+      "Hoa bia"
+    ],
+    "tags": [
+      "Lạnh",
+      "Có cồn"
+    ],
+    "available_time": "Trưa/Tối",
+    "best_paired_with": [
+      "pho-06",
+      "pho-11"
+    ],
+    "is_available": true
+  },
+  {
+    "id": "pho-15",
+    "name": "Chè khúc bạch",
+    "category": "Tráng miệng",
+    "price": 35000,
+    "description": "Khúc bạch sữa mềm mịn, nhãn, hạnh nhân lát, nước đường phèn mát lạnh.",
+    "ingredients": [
+      "Sữa tươi",
+      "Gelatin",
+      "Nhãn",
+      "Hạnh nhân"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  },
+  {
+    "id": "pho-16",
+    "name": "Sữa chua nếp cẩm",
+    "category": "Tráng miệng",
+    "price": 30000,
+    "description": "Sữa chua dẻo chua nhẹ ăn cùng nếp cẩm bùi bùi.",
+    "ingredients": [
+      "Sữa chua",
+      "Nếp cẩm"
+    ],
+    "tags": [
+      "Ngọt",
+      "Lạnh"
+    ],
+    "available_time": "Cả ngày",
+    "best_paired_with": [],
+    "is_available": true
+  }
+]

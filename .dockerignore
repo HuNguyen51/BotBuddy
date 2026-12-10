@@ -71,3 +71,8 @@ data/vector_store/
 *.md
 LICENSE
 uv.lock
+
+# botbuddy
+data/.qdrant/
+.pytest_cache/
+_backup_old/

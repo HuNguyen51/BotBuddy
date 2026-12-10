@@ -1,0 +1,33 @@
+# ============================================================
+# Cấu hình botbuddy
+# Biến môi trường (file .env) sẽ ghi đè một số giá trị bên dưới,
+# xem .env.example.
+# ============================================================
+
+llm:
+  model: "gemini-3.5-flash-lite"   # ghi đè bằng GEMINI_MODEL
+  temperature: null                # null = dùng mặc định của Gemini (khuyên dùng với Gemini 3.x)
+  max_output_tokens: 2048
+  timeout: 60                      # giây
+  max_retries: 2
+
+agent:
+  recursion_limit: 25              # số bước tối đa của graph trong một lượt hỏi
+  max_history_messages: 30         # số tin nhắn gần nhất gửi cho LLM
+
+search:
+  mode: "keyword"                  # keyword | semantic (ghi đè bằng BOTBUDDY_SEARCH_MODE)
+  top_k: 5
+
+# Chỉ dùng khi search.mode = semantic (cần: uv sync --extra semantic)
+semantic:
+  embedding_model: "AITeamVN/Vietnamese_Embedding"
+  qdrant_path: "data/.qdrant"
+  collection_name: "botbuddy_menu"
+  quality_threshold: 60            # món dưới ngưỡng điểm chất lượng sẽ không được index
+
+data:
+  dir: "data"
+
+logging:
+  level: "INFO"

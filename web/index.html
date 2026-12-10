@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#000000" />
+  <title>botbuddy</title>
+  <link rel="icon" href="data:," />
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app" id="app">
+
+    <!-- Màn hình đăng nhập -->
+    <section class="screen" id="screen-login">
+      <div class="login">
+        <div class="brand">
+          <div class="brand-mark">b</div>
+          <h1>botbuddy</h1>
+          <p class="muted">Trợ lý gọi món của quán</p>
+        </div>
+        <form id="login-form" class="login-form" autocomplete="off">
+          <label for="username" class="label">Username</label>
+          <input id="username" class="input" placeholder="vd: an" autocapitalize="none" spellcheck="false" />
+          <p class="error" id="login-error" hidden></p>
+          <button class="btn btn-primary" type="submit">Tiếp tục</button>
+        </form>
+        <p class="hint muted">Tài khoản mẫu: an, linh, minh, trang, khoa</p>
+      </div>
+    </section>
+
+    <!-- Màn hình chọn quán -->
+    <section class="screen" id="screen-restaurants" hidden>
+      <header class="topbar">
+        <div class="topbar-title">
+          <span class="muted small">Xin chào</span>
+          <strong id="customer-name"></strong>
+        </div>
+        <button class="btn btn-ghost" id="logout-btn">Đăng xuất</button>
+      </header>
+      <div class="content">
+        <h2 class="section-title">Chọn quán để bắt đầu chat</h2>
+        <ul class="restaurant-list" id="restaurant-list"></ul>
+      </div>
+    </section>
+
+    <!-- Màn hình chat -->
+    <section class="screen" id="screen-chat" hidden>
+      <header class="topbar">
+        <button class="icon-btn" id="back-btn" aria-label="Quay lại">
+          <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="topbar-title">
+          <strong id="chat-title"></strong>
+          <span class="muted small" id="chat-subtitle"></span>
+        </div>
+        <button class="icon-btn" id="menu-btn" aria-label="Menu">
+          <svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h16M4 18h10"/></svg>
+        </button>
+        <button class="icon-btn" id="cart-btn" aria-label="Giỏ hàng">
+          <svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><path d="M6 6L5 3H2"/><circle cx="9" cy="20" r="1.3"/><circle cx="18" cy="20" r="1.3"/></svg>
+          <span class="badge" id="cart-badge" hidden>0</span>
+        </button>
+        <button class="icon-btn" id="reset-btn" aria-label="Xoá cuộc trò chuyện" title="Xoá cuộc trò chuyện">
+          <svg viewBox="0 0 24 24"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3"/></svg>
+        </button>
+      </header>
+
+      <main class="messages" id="messages"></main>
+
+      <form class="composer" id="composer">
+        <textarea id="input" rows="1" placeholder="Nhắn cho botbuddy..." maxlength="4000"></textarea>
+        <button class="send-btn" id="send-btn" type="submit" aria-label="Gửi">
+          <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </button>
+      </form>
+    </section>
+
+    <!-- Bottom sheet: giỏ hàng / menu -->
+    <div class="sheet-backdrop" id="sheet-backdrop" hidden></div>
+    <aside class="sheet" id="sheet" hidden>
+      <div class="sheet-head">
+        <strong id="sheet-title"></strong>
+        <button class="icon-btn" id="sheet-close" aria-label="Đóng">
+          <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+      <div class="sheet-body" id="sheet-body"></div>
+    </aside>
+
+  </div>
+  <script src="/static/app.js"></script>
+</body>
+</html>

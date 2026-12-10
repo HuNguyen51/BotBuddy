@@ -1,0 +1,66 @@
+[
+  {
+    "id": "msg-0001",
+    "username": "linh",
+    "restaurant_id": "may-coffee",
+    "role": "user",
+    "content": "Quán có món nào ít ngọt không ạ?",
+    "created_at": "2026-12-08T08:15:02+07:00"
+  },
+  {
+    "id": "msg-0002",
+    "username": "linh",
+    "restaurant_id": "may-coffee",
+    "role": "assistant",
+    "content": "Chào Linh! Nếu bạn thích ít ngọt thì có **Cà phê đen đá** (29.000đ), **Cold brew cam vàng** (49.000đ) chua thanh, ít đắng, hoặc **Matcha latte** (49.000đ) vị ít ngọt. Bạn muốn thử món nào không?",
+    "created_at": "2026-12-08T08:15:06+07:00"
+  },
+  {
+    "id": "msg-0003",
+    "username": "linh",
+    "restaurant_id": "may-coffee",
+    "role": "user",
+    "content": "Matcha latte giá bao nhiêu vậy?",
+    "created_at": "2026-12-08T08:16:10+07:00"
+  },
+  {
+    "id": "msg-0004",
+    "username": "linh",
+    "restaurant_id": "may-coffee",
+    "role": "assistant",
+    "content": "**Matcha latte** giá **49.000đ**, pha từ matcha Uji với sữa tươi, có thể chọn nóng hoặc đá. Món này rất hợp với **Bánh tiramisu** (49.000đ) hoặc **Bánh croissant bơ** (35.000đ). Bạn muốn mình thêm vào giỏ không?",
+    "created_at": "2026-12-08T08:16:14+07:00"
+  },
+  {
+    "id": "msg-0005",
+    "username": "an",
+    "restaurant_id": "pho-ha-thanh",
+    "role": "user",
+    "content": "Quán mở cửa mấy giờ vậy?",
+    "created_at": "2026-12-09T06:40:00+07:00"
+  },
+  {
+    "id": "msg-0006",
+    "username": "an",
+    "restaurant_id": "pho-ha-thanh",
+    "role": "assistant",
+    "content": "Phở Hà Thành mở cửa từ **06:00 đến 22:00** hằng ngày, tại 45 Hàng Bông, Hoàn Kiếm. Bạn muốn xem menu phở không?",
+    "created_at": "2026-12-09T06:40:03+07:00"
+  },
+  {
+    "id": "msg-ef448a90a394",
+    "username": "an",
+    "restaurant_id": "pho-ha-thanh",
+    "role": "user",
+    "content": "tôi muốn ăn món gì ngọt, bạn có không",
+    "created_at": "2026-12-10T18:26:14+07:00"
+  },
+  {
+    "id": "msg-bd0ff99a5f0c",
+    "username": "an",
+    "restaurant_id": "pho-ha-thanh",
+    "role": "assistant",
+    "content": "Quán có một số món ngọt và giải khát rất hợp khẩu vị đấy ạ:\n\n- **Chè khúc bạch** (35.000đ): Thanh mát, ngọt dịu, ăn rất đã miệng.\n- **Sữa chua nếp cẩm** (30.000đ): Sữa chua chua ngọt kết hợp nếp cẩm thơm dẻo.\n- **Nước sấu đá** (25.000đ): Thức uống chua ngọt giải nhiệt quen thuộc của Hà Nội.\n\nBạn có muốn thử một trong các món này không?",
+    "created_at": "2026-12-10T18:26:16+07:00"
+  }
+]

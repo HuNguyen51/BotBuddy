@@ -1,0 +1,73 @@
+[
+  {
+    "id": "seoul-bbq",
+    "name": "Seoul BBQ House",
+    "cuisine": "Nướng Hàn Quốc",
+    "description": "Quán nướng kiểu Hàn, bếp than hoa tại bàn, hợp đi nhóm và nhậu nhẹ.",
+    "address": "12 Nguyễn Văn Linh, Quận 7, TP.HCM",
+    "phone": "028 3777 1212",
+    "opening_hours": "10:30 - 23:00",
+    "service_charge_rate": 0.05,
+    "vat_rate": 0.08,
+    "vouchers": [
+      {
+        "code": "BBQ10",
+        "type": "percent",
+        "value": 10,
+        "min_subtotal": 500000,
+        "max_discount": 100000,
+        "description": "Giảm 10% (tối đa 100.000đ) cho hoá đơn từ 500.000đ"
+      },
+      {
+        "code": "BIA0D",
+        "type": "fixed",
+        "value": 55000,
+        "min_subtotal": 300000,
+        "max_discount": null,
+        "description": "Tặng 1 ly Bia Sapporo (giảm 55.000đ) cho hoá đơn từ 300.000đ"
+      }
+    ]
+  },
+  {
+    "id": "pho-ha-thanh",
+    "name": "Phở Hà Thành",
+    "cuisine": "Món Việt, phở và bún",
+    "description": "Phở bò nước dùng ninh xương 12 tiếng, bún chả và các món ăn sáng Hà Nội.",
+    "address": "45 Hàng Bông, Hoàn Kiếm, Hà Nội",
+    "phone": "024 3826 4545",
+    "opening_hours": "06:00 - 22:00",
+    "service_charge_rate": 0.0,
+    "vat_rate": 0.08,
+    "vouchers": [
+      {
+        "code": "PHOSANG",
+        "type": "fixed",
+        "value": 15000,
+        "min_subtotal": 100000,
+        "max_discount": null,
+        "description": "Giảm 15.000đ cho hoá đơn từ 100.000đ"
+      }
+    ]
+  },
+  {
+    "id": "may-coffee",
+    "name": "Mây Coffee",
+    "cuisine": "Cà phê, trà và bánh ngọt",
+    "description": "Quán cà phê yên tĩnh, rang xay tại chỗ, có bánh ngọt nướng mỗi sáng.",
+    "address": "8 Phan Đình Phùng, Phường 2, Đà Lạt",
+    "phone": "0263 382 0808",
+    "opening_hours": "07:00 - 22:30",
+    "service_charge_rate": 0.0,
+    "vat_rate": 0.08,
+    "vouchers": [
+      {
+        "code": "MAY20",
+        "type": "percent",
+        "value": 20,
+        "min_subtotal": 80000,
+        "max_discount": 30000,
+        "description": "Giảm 20% (tối đa 30.000đ) cho hoá đơn từ 80.000đ"
+      }
+    ]
+  }
+]
